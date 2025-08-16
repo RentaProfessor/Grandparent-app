@@ -1,0 +1,22 @@
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+// GrandparentAI Development Debug Configuration
+
+PRODUCT_BUNDLE_IDENTIFIER = com.futureclarity.grandparentai.dev
+PRODUCT_NAME = GrandparentAI Dev
+DEVELOPMENT_TEAM = $(inherited)
+
+// Debug-specific settings
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym
+ENABLE_TESTABILITY = YES
+GCC_OPTIMIZATION_LEVEL = 0
+SWIFT_OPTIMIZATION_LEVEL = -Onone
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG DEV
+
+// iOS Deployment
+IPHONEOS_DEPLOYMENT_TARGET = 16.0
+TARGETED_DEVICE_FAMILY = 1
+
+// Code Signing
+CODE_SIGN_STYLE = Automatic
